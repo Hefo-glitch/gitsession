@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sagarmatha Engineering College</title>
+  <style>
+    :root {
+      --navy: #102a43;
+      --blue: #1479c9;
+      --gold: #f4b400;
+      --light: #f4f7fb;
+      --text: #263746;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--light);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 { margin: 0; font-size: 24px; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 24px;
+      font-weight: bold;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      min-height: 360px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #1479c9, #102a43);
+      color: white;
+    }
+
+    .hero h2 { font-size: 48px; margin: 0 0 12px; }
+    .hero p { font-size: 20px; margin-bottom: 24px; }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 12px 22px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 65px 8%; }
+    section h2 { color: var(--navy); text-align: center; margin-top: 0; }
+
+    .subjects {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1000px;
+      margin: 30px auto 0;
+    }
+
+    .card {
+      background: white;
+      border-top: 5px solid var(--blue);
+      border-radius: 6px;
+      padding: 28px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(16, 42, 67, 0.08);
+    }
+
+    .card h3 { color: var(--blue); margin-bottom: 8px; }
+
+    .location {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .location h2 { color: white; }
+
+    footer {
+      background: #091b2c;
+      color: white;
+      text-align: center;
+      padding: 18px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      header { align-items: flex-start; flex-direction: column; gap: 12px; }
+      nav a { margin: 0 16px 0 0; }
+      .hero h2 { font-size: 34px; }
+      .subjects { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sagarmatha Engineering College</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#location">Location</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h2>Build Your Future in Engineering</h2>
+        <p>Quality education, practical skills, and professional excellence.</p>
+        <a class="button" href="#subjects">Explore Programs</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2>Welcome to Sagarmatha Engineering College</h2>
+      <p style="max-width: 800px; margin: 20px auto; text-align: center;">
+        Sagarmatha Engineering College is committed to developing skilled, responsible,
+        and innovative engineering professionals who are prepared for the challenges of the future.
+      </p>
+    </section>
+
+    <section id="subjects" style="background: white;">
+      <h2>Our Engineering Subjects</h2>
+      <div class="subjects">
+        <div class="card">
+          <h3>BCT</h3>
+          <p>Computer Engineering</p>
+        </div>
+        <div class="card">
+          <h3>BEI</h3>
+          <p>Electronics and Information Engineering</p>
+        </div>
+        <div class="card">
+          <h3>BCE</h3>
+          <p>Civil Engineering</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="location" id="location">
+      <h2>Our Location</h2>
+      <p>Sanepa, Lalitpur</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sagarmatha Engineering College</p>
+  </footer>
+</body>
+</html>
